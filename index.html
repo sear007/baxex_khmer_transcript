@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KT - BAXEX</title>
+    <meta name="description" content="បំប្លែងសំឡេងទៅជាអត្ថបទ និងចំណងជើងរង (SRT) ភាសាខ្មែរដោយស្វ័យប្រវត្តិជាមួយ KT ផ្តល់ជូនដោយ BAXEX។" />
+    <meta name="keywords" content="BAXEX, KT, Khmer Transcript, Audio to Text, Khmer Transcription, បំប្លែងសំឡេង, អត្ថបទរត់" />
+    <meta property="og:title" content="KT - BAXEX" />
+    <meta property="og:description" content="សេវាកម្មបំប្លែងសំឡេងទៅជាឯកសារ SRT ជាភាសាខ្មែរ ផ្តល់ជូនដោយ BAXEX" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Lock fetch to prevent polyfills from overwriting it in the browser
+      (function() {
+        const originalFetch = window.fetch;
+        Object.defineProperty(window, 'fetch', {
+          get: () => originalFetch,
+          set: (v) => { console.warn('Blocked attempt to overwrite fetch'); },
+          configurable: false
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
